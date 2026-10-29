@@ -15,3 +15,5 @@ int main(void) {
     printf("%lld\n", x * x == total ? x : -1LL);
     return 0;
 }
+
+// updated 2026-10-29T19:55:42
