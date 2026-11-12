@@ -24,3 +24,5 @@ int main(void) {
     printf("%d\n", a[k - 1]);
     return 0;
 }
+
+// updated 2026-11-12T15:11:05
