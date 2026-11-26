@@ -24,3 +24,5 @@ int main(void) {
     printf("%d\n", count > n / 2 ? candidate : -1);
     return 0;
 }
+
+// updated 2026-11-26T23:50:12
